@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #000000;
+    color: white;
+    
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    
+}
+
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background: #d40606;
+    color: white;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+
+
+
+.properties {
+    padding: 40px;
+    text-align: center;
+}
+
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+
+
+
+.card {
+    margin: 10px;
+    border: 3px solid #1b1b1b;
+    width: 220px;
+    
+}
+
+.card img {
+    width: 100%;
+}
+
+
+
+.card h3 {
+    padding: 10px;
+}
+
+
+
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+    color: white;
+}
